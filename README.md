@@ -1,38 +1,103 @@
 <div align="center">
-<img src="Header.png" align="center" width="1280" height="350"/>
+
+<img src="https://raw.githubusercontent.com/Bitz-Studio/.github/main/profile/assets/banner.png" alt="BitzStudio — Design-Driven Web Development" width="100%" />
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/Bitz-Studio/.github/main/profile/assets/logo.png" alt="BitzStudio" width="90" />
+
+# BitzStudio
+
+**Custom Software · Web · Mobile · AI**
+
+Software and web development studio building custom software, web apps, websites, and AI solutions for growing businesses — from first idea to live launch.
+
+[![Website](https://img.shields.io/badge/Website-bitzstudio.com-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white)](https://bitzstudio.com/)
+[![Email](https://img.shields.io/badge/Email-info@bitzstudio.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@bitzstudio.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923148062432)
+
 </div>
 
-<h1 align="center">BitzStudio</h1>
-<h3 align="center">Bitzstudio specializes in Ecommerce Solutions, Website Design, Mobile App Development, and UX/UI Development.
-We work with clients all over the world (including the United States, South Africa, Europe, Japan, Austria, and Asia). We help you reach new heights of success by taking your business to the next level.</h3>
+---
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ahsanalikhan&label=Profile%20views&color=0e75b6&style=flat" alt="ahsanalikhan" /> </p>
+## 👋 About Us
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ahsanalikhan" alt="ahsanalikhan" /></a> </p>
+At **BitzStudio**, we design and develop high-performing websites, web apps, and mobile apps — and we know how to position them for success. We handle **design, development, and delivery in one place**, working with startups, small teams, and established companies who value quality work and clear communication.
 
-<p align="left"> <a href="https://twitter.com/bitzstudio" target="blank"><img src="https://img.shields.io/twitter/follow/bitzstudio?logo=twitter&style=for-the-badge" alt="bitzstudio" /></a> </p>
+Based in Lahore, Pakistan 🇵🇰 — serving clients across the US, UK, Europe, the GCC, and worldwide 🌍
 
-- 🤝 Looking for [collaboration](https://bitzstudio.com/)
+---
 
-- 📝 Design Portfolio [Behance](https://www.behance.net/bitzstudiolhr)
+## 🛠️ What We Do
 
-- 👨‍💻 Portfolio [BitzStudio/](https://bitzstudio.com)
+| Service | What we build |
+|---|---|
+| **Custom Software** | Scalable web apps and enterprise-grade platforms tailored to your workflows |
+| **Web Development** | Fast, secure, scalable websites and dynamic CMS platforms |
+| **WordPress** | Hand-coded themes, WooCommerce, multilingual & headless WordPress with React |
+| **Mobile Apps** | High-performance custom iOS & Android apps |
+| **UI/UX Design** | Research, wireframing, prototyping, and responsive design |
+| **AI Integration** | Adding AI features & automation to new and existing products |
+| **MVP Development** | Rapid MVPs so startups can validate and launch fast |
 
-- 📫 Reach me out **info@bitzstudio.com**
+---
 
-<h3 align="left">Connect with us:</h3>
-<p align="left">
-<a href="https://twitter.com/bitzstudio" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="bitzstudio" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/company/bitz-studio" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="php-wordpress-expert/" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/3488075" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="3488075" height="30" width="40" /></a>
-<a href="https://fb.com/bitzstudio" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="bitzstudio" height="30" width="40" /></a>
-<a href="https://instagram.com/bitzstudio" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="bitzstudio" height="30" width="40" /></a>
-<a href="https://dribbble.com/bitzstudio" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/dribbble.svg" alt="bitzstudio" height="30" width="40" /></a>
-<a href="https://www.behance.net/bitzstudiolhr" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg" alt="bitzstudiolhr" height="30" width="40" /></a>
-</p>
+## 🧰 Tech Stack
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://codeigniter.com" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/codeigniter.svg" alt="codeigniter" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://gulpjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gulp/gulp-plain.svg" alt="gulp" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.invisionapp.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/invisionapp/invisionapp-icon.svg" alt="invision" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.sketch.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sketchapp/sketchapp-icon.svg" alt="sketch" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+**Frontend**
 
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat&logo=vuedotjs&logoColor=4FC08D)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
 
+**Backend**
 
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=flat&logo=codeigniter&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+
+**CMS & Platforms**
+
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat&logo=shopify&logoColor=white)
+![Webflow](https://img.shields.io/badge/Webflow-4353FF?style=flat&logo=webflow&logoColor=white)
+![Framer](https://img.shields.io/badge/Framer-0055FF?style=flat&logo=framer&logoColor=white)
+
+---
+
+## 🚀 Our Process
+
+`Analysis` → `Research` → `Design` → `Development` → `Quality Assurance` → `Support`
+
+---
+
+## 💼 Selected Work
+
+Explore our latest projects and case studies → **[bitzstudio.com/portfolio](https://bitzstudio.com/portfolio/)**
+
+---
+
+## 📬 Let's Build Something Great
+
+Whether you're a startup or an established brand, we turn your vision into clean, modern, conversion-driven products.
+
+**[Get a free consultation →](https://bitzstudio.com/contact-us/)**
+
+<div align="center">
+
+[![Website](https://img.shields.io/badge/Website-2563EB?style=flat&logo=google-chrome&logoColor=white)](https://bitzstudio.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/bitz-studio/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/bitzstudio/)
+[![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/bitzstudio)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/bitzstudio)
+[![Behance](https://img.shields.io/badge/Behance-1769FF?style=flat&logo=behance&logoColor=white)](https://www.behance.net/bitzstudiolhr)
+[![Clutch](https://img.shields.io/badge/Clutch-Reviews-17313B?style=flat)](https://clutch.co/profile/bitzstudio)
+[![Trustpilot](https://img.shields.io/badge/Trustpilot-Reviews-00B67A?style=flat&logo=trustpilot&logoColor=white)](https://www.trustpilot.com/review/bitzstudio.com)
+
+📞 +92 314 8062432 · 📍 Lahore, Pakistan
+
+</div>
