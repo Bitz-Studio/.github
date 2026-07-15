@@ -2,9 +2,6 @@
 
 <img src="banner.png" alt="BitzStudio — Design-Driven Web Development" width="100%" />
 
-<br/><br/>
-
-<img src="logo.png" alt="BitzStudio" width="90" />
 
 # BitzStudio
 
