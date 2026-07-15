@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Bitz-Studio/.github/main/profile/assets/banner.png" alt="BitzStudio — Design-Driven Web Development" width="100%" />
+<img src="banner.png" alt="BitzStudio — Design-Driven Web Development" width="100%" />
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/Bitz-Studio/.github/main/profile/assets/logo.png" alt="BitzStudio" width="90" />
+<img src="logo.png" alt="BitzStudio" width="90" />
 
 # BitzStudio
 
