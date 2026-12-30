@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.png" alt="BitzStudio — Design-Driven Web Development" width="100%" />
+<img src="banner_bitz.png" alt="BitzStudio" width="100%" />
 
 
 # BitzStudio
